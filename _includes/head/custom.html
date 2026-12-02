@@ -79,4 +79,39 @@
   })();
 </script>
 
+<!-- Accessibility: readable link and secondary-text colors (checked against the background photo
+     showing through the panel), a skip link for keyboard users, and keyboard support for the theme toggle. -->
+<style>
+  :root {
+    --global-link-color: #256375;
+    --global-text-color-light: #575d61;
+  }
+  html[data-theme="dark"] {
+    --global-link-color: #84e0f6;
+  }
+  .skip-link {
+    position: absolute;
+    left: 0.5em;
+    top: -3em;
+    z-index: 100;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font-weight: bold;
+    transition: none;
+  }
+  .skip-link:focus { top: 0.5em; }
+</style>
+<script>
+  document.addEventListener("keydown", function (e) {
+    /* Let Enter or Space activate the light/dark toggle, like a real button. */
+    var t = e.target;
+    if ((e.key === "Enter" || e.key === " ") && t.closest && t.closest("#theme-toggle")) {
+      e.preventDefault();
+      t.click();
+    }
+  });
+</script>
+
 <!-- end custom head snippets -->
