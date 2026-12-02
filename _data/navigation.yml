@@ -1,27 +1,16 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# Links in the menu bar at the top of the site, in the order they appear.
+# To reorder, move a whole entry (its "- title" line and "url" line together).
+# To hide a page from the menu, delete its entry; the page itself still exists.
 
 main:
   - title: "Publications"
     url: /publications/
 
   - title: "Talks"
-    url: /talks/    
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+    url: /talks/
+
   - title: "CV"
     url: /cv/
-    
-  #- title: "Guide"
-  #  url: /markdown/
 
   - title: "In the Media"
     url: /media/
@@ -31,3 +20,6 @@ main:
 
   - title: "Resources"
     url: /resources/
+
+  - title: "Blog Posts"
+    url: /year-archive/
