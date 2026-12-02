@@ -18,7 +18,7 @@
 #   link_text:    text for that link (optional, default "Open")
 #   updated:      date it was last updated, e.g. 2026-10-16 (optional)
 
-- title: "Municipalities with coyote encounter probability on trails"
-  description: "Click on a muncipality to view a coyote encounter risk within that area, with percentiles given relative to the rest of the Twin Cities Metropolitan Area."   # replace with what the map shows
+- title: "Coyote encounter risk on Twin Cities Metro Area trails"
+  description: "Click on a muncipality to view a coyote encounter risk within those boundaries, with percentiles given relative to the rest of the Twin Cities Metropolitan Area. Funding for this work was provided by the Legislative Citizen Commission on Minnesota Resources."   # replace with what the map shows
   embed: https://geodevm.github.io/risk_maps/options/
   height: 450
